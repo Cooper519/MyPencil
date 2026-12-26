@@ -1,0 +1,14 @@
+{
+  "name": "@mypencil/server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mypencil/scene-graph": "workspace:*",
+    "@mypencil/collab": "workspace:*",
+    "@mypencil/mcp": "workspace:*",
+    "@mypencil/fig": "workspace:*",
+    "yjs": "^13.6.27",
+    "ws": "^8.18.3",
+    "hono": "^4.11.0"
+  }
+}

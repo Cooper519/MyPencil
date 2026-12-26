@@ -1,0 +1,9 @@
+{
+  "name": "@mypencil/scene-graph",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "valibot": "^1.2.0"
+  }
+}

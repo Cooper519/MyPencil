@@ -1,0 +1,11 @@
+{
+  "name": "@mypencil/collab",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@mypencil/scene-graph": "workspace:*",
+    "yjs": "^13.6.27",
+    "valibot": "^1.2.0"
+  }
+}

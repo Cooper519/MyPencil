@@ -1,0 +1,27 @@
+{
+  "name": "mypencil",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "packageManager": "pnpm@12.4.1",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @mypencil/web build",
+    "build:exe": "pnpm build && pnpm dlx node-win-x64@26.15.1 apps/server/build-exe.mjs",
+    "test:exe": "node apps/server/test-exe.mjs dist/MyPencil.exe",
+    "start": "node apps/server/src/main.ts",
+    "dev": "pnpm build && pnpm start",
+    "mcp": "node packages/mcp/src/stdio.ts",
+    "check": "vue-tsc --noEmit && node check.mjs",
+    "test": "node --test \"packages/*/src/*.test.ts\" \"apps/*/src/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@types/ws": "^8.18.1",
+    "esbuild": "0.28.2",
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.2.0"
+  }
+}
