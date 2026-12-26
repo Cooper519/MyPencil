@@ -27,4 +27,6 @@ pnpm dev
 
 ## 许可
 
-MyPencil 采用 [MIT + No Capture（MITNC-1.1）](LICENSE)。项目参考 [OpenPencil v0.19.0](https://github.com/open-pencil/open-pencil/tree/v0.19.0) 的架构；来自该项目的 Kiwi 格式定义沿用[原 MIT 许可](packages/fig/NOTICE.md)。
+MyPencil 采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 节明确排除 Anthropic, PBC 及条款所列的其他主体。
+
+项目参考 [OpenPencil v0.19.0](https://github.com/open-pencil/open-pencil/tree/v0.19.0) 的架构；来自该项目的 Kiwi 格式定义沿用[原 MIT 许可](packages/fig/NOTICE.md)。
